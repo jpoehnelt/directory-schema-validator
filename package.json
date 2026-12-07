@@ -37,7 +37,7 @@
     "directory-tree": "^3.0.1",
     "fast-glob": "^3.2.11",
     "lodash": "^4.17.21",
-    "yargs": "^17.3.1"
+    "yargs": "^18.2.0"
   },
   "devDependencies": {
     "@types/ajv": "^1.0.0",
